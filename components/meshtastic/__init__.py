@@ -703,7 +703,7 @@ REMOTE_HARDWARE_SCHEMA = cv.Schema(
 CONFIG_SCHEMA = cv.Schema(
     {
         cv.GenerateID(): cv.declare_id(Meshtastic),
-        cv.Required(CONF_RADIO): cv.Any(cv.use_id(sx126x.SX126x), cv.use_id(sx127x.SX127x))),
+        cv.Required(CONF_RADIO): cv.Any(cv.use_id(sx126x.SX126x), cv.use_id(sx127x.SX127x)),
         cv.Optional(CONF_LONG_NAME): cv.All(cv.string, cv.Length(max=40)),
         cv.Optional(CONF_SHORT_NAME): cv.All(cv.string, cv.Length(max=4)),
         cv.Optional(CONF_NODE_NUM): cv.hex_uint32_t,
