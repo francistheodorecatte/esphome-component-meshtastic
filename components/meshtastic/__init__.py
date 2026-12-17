@@ -8,6 +8,7 @@ from esphome import automation
 from esphome.components import binary_sensor, spi, switch
 from esphome.const import CONF_ID, CONF_NAME, CONF_TRIGGER_ID
 from esphome.core import CORE
+from esphome.components import sx126x, sx127x
 
 from . import _enums
 
